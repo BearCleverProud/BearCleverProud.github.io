@@ -1,309 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="shortcut icon" href="./pic/github_s.jpg">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conghao Xiong</title>
+<meta name="description" content="Conghao Xiong, researcher at Huawei Hong Kong Research Center, working on coding agents.">
+<link rel="shortcut icon" href="./pic/github_s.jpg">
+<style>
+:root {
+  --text: #1d2129;
+  --muted: #646b78;
+  --rule: #e5e7eb;
+  --link: #1a56b8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font: 16.5px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 800px; margin: 0 auto; padding: 56px 24px 64px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
-<meta name="keywords" content="Conghao Xiong, Conghao Xiong, Department of Computer Science, The Chinese University of Hong Kong"> 
-<meta name="description" content="Conghao Xiong&#39;s home page">
-<!-- <meta name="google-site-verification" content="X2QFrl-bPeg9AdlMt4VKT9v6MJUSTCf-SrY3CvKt4Zs" /> -->
-<link rel="stylesheet" href="jemdoc.css" type="text/css">
-<title>Conghao Xiong&#39;s Homepage</title>
-<!-- Google Analytics -->
-<!-- <script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+header { display: flex; align-items: center; gap: 28px; }
+header img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; flex: none; }
+h1 { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 650; }
+.affil { margin: 4px 0 0; color: var(--muted); }
+.links { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 2px 16px; }
 
-ga('create', 'UA-159069803-1', 'auto');
-ga('send', 'pageview');
-</script> -->
-<!-- End Google Analytics -->
-<!--
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+h2 { margin: 44px 0 12px; font-size: 20px; font-weight: 650; }
+h3 { margin: 22px 0 6px; font-size: 16.5px; font-weight: 650; }
+p { margin: 0 0 12px; }
+.bio { margin-top: 32px; }
 
-  ga('create', 'UA-87320911-1', 'auto');
-  ga('send', 'pageview');
+ul.news { list-style: none; margin: 0; padding: 0; }
+ul.news li { display: flex; gap: 14px; padding: 3px 0; }
+ul.news time { flex: 0 0 78px; color: var(--muted); font-variant-numeric: tabular-nums; }
+details summary { cursor: pointer; color: var(--muted); margin-top: 6px; }
 
-</script>
--->
+.pub { margin: 0 0 14px; }
+.pub .t { font-weight: 600; }
+.pub .a, .pub .v { color: var(--muted); font-size: 15px; }
+.pub .a b { color: var(--text); font-weight: 600; }
+.pub .v a { margin-left: 10px; }
+
+.rows p { margin: 0 0 6px; }
+.svc { margin: 0; padding-left: 20px; }
+.svc li { padding: 1px 0; }
+.svc b { font-weight: 600; }
+a.tag:hover { text-decoration: none; filter: brightness(0.96); }
+.news-box { height: 236px; overflow-y: auto; padding: 10px 14px; background: #f7f8fa; border-radius: 10px; }
+@media (max-width: 560px) { .news-box { height: 300px; padding: 8px 10px; } }
+
+/* v7 accents */
+:root { --accent: #1f3fbf; --accent-wash: #eef1fc; --tag: #a15c00; --tag-wash: #fff3e0; }
+header { padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
+header img { width: 140px; height: 140px; border-radius: 50%; object-position: 50% 50%; box-shadow: 0 0 0 1px var(--rule); }
+h1 { font-size: 34px; letter-spacing: -0.015em; font-weight: 700; }
+.affil { font-size: 16.5px; }
+.links a { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px 3px 7px; border-radius: 8px; background: var(--accent-wash); color: var(--accent); font-size: 14.5px; font-weight: 500; }
+.links a:hover { background: #e0e6fb; text-decoration: none; }
+.links img { width: 16px; height: 16px; border-radius: 3px; box-shadow: none; object-fit: contain; }
+.links { gap: 6px; margin-top: 14px; }
+h2 { display: flex; align-items: center; gap: 10px; }
+h2::before { content: ""; width: 4px; height: 20px; border-radius: 2px; background: var(--accent); }
+h3 { color: var(--accent); }
+ul.news time { color: var(--accent); font-weight: 500; white-space: nowrap; }
+.pub { display: grid; grid-template-columns: 132px 1fr; gap: 18px; align-items: start; padding: 12px 0; margin: 0; border-top: 1px solid var(--rule); }
+h3 + .pub { border-top: 0; }
+.pub .th { width: 132px; height: 84px; border-radius: 8px; background: #f5f6f8; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.pub .th img { width: 100%; height: 100%; object-fit: contain; padding: 4px; mix-blend-mode: multiply; }
+.pub .th.word { background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; }
+.pub .v b { color: var(--text); font-weight: 650; }
+.tag { margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: var(--tag-wash); color: var(--tag); font-size: 12.5px; font-weight: 600; }
+@media (max-width: 560px) {
+  header img { width: 92px; height: 92px; border-radius: 50%; }
+  h1 { font-size: 26px; }
+  .pub { grid-template-columns: 1fr; gap: 8px; }
+  .pub .th { width: 100%; height: 150px; }
+}
+footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+
+@media (max-width: 560px) {
+  main { padding: 32px 18px 48px; }
+  header { gap: 18px; }
+  header img { width: 92px; height: 92px; border-radius: 50%; }
+  h1 { font-size: 24px; }
+  ul.news time { flex-basis: 74px; font-size: 14.5px; }
+}
+</style>
 </head>
 <body>
-<div id="layout-content" style="margin-top:25px">
+<main>
 
-<table>
-	<tbody>
-		<tr>
-			<td width="650">
-				<div id="toptitle">					
-					<h1>Conghao XIONG</h1>
-				</div>
+<header>
+  <img src="./pic/avatar.jpg" alt="Conghao Xiong">
+  <div>
+    <h1>Conghao Xiong</h1>
+    <p class="affil">Researcher, Huawei Hong Kong Research Center</p>
+    <p class="links">
+      <a href="mailto:conghao.xiong@gmail.com">✉ Email</a>
+      <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao"><img src="./pic/google_scholar.png" alt="">Google Scholar</a>
+      <a href="https://github.com/BearCleverProud"><img src="./pic/github_s.jpg" alt="">GitHub</a>
+      <a href="https://huggingface.co/Conghao97"><img src="./pic/hf_s.png" alt="">Hugging Face</a>
+      <a href="https://www.linkedin.com/in/conghao-xiong-cuhk/"><img src="./pic/LinkedIn_s.png" alt="">LinkedIn</a>
+    </p>
+  </div>
+</header>
 
-				<h3>PhD Candidate </h3>
-				<p>
-					Department of Computer Science and Engineering <br>
-					The Chinese University of Hong Kong<br>
-					<span class="research-tagline">Gigapixel Image Understanding · Multimodal Learning · Computational Pathology</span><br>
-					<br>
-					Email: <a href="mailto:chxiong21@cse.cuhk.edu.hk">chxiong21@cse.cuhk.edu.hk</a>
-				</p>
-				<p class="social-links">
-					<a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao"><img src="./pic/google_scholar.png" height="30" alt="Google Scholar"></a>
-					<a href="https://github.com/BearCleverProud"><img src="./pic/github_s.jpg" height="30" alt="GitHub"></a>
-					<!-- <a href="https://www.researchgate.net/profile/Luyang_Luo"><img src="./pic/rg.png" height="30" alt="ResearchGate"></a> -->
-					<a href="https://www.linkedin.com/in/conghao-xiong-cuhk/"><img src="./pic/LinkedIn_s.png" height="30" alt="LinkedIn"></a>
-				</p>
-			</td>
-			<td>
-				<img src="./pic/conghao.jpg" width="250" alt="Conghao Xiong"><br>
-			</td>
-		</tr>
-	</tbody>
-</table>
+<section class="bio">
+  <p>I am currently a researcher at the Language Model Lab, Huawei Hong Kong Research Center, working on coding agents. My recent work includes <a href="https://arxiv.org/abs/2612.03336">ProgramGen</a>, which builds long-horizon training environments for coding agents from real repositories, and I am part of <a href="https://intellegox.net/">LegoX</a>, an open-source collection of agentic data, training frameworks, benchmarks, and models.</p>
+  <p>I received my Ph.D. from <a href="https://www.cse.cuhk.edu.hk">The Chinese University of Hong Kong</a>, supervised by <a href="https://www.cse.cuhk.edu.hk/irwin.king/home">Prof. Irwin King</a>, <a href="https://en.wikipedia.org/wiki/Joseph_Sung">Prof. Joseph J. Y. Sung</a>, and <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>, where I worked on computational pathology. I received my B.Eng. from <a href="http://en.hit.edu.cn">Harbin Institute of Technology</a>.</p>
+</section>
 
-<!--<h2>Biography [<a href="./CV-JinYueming.pdf">CV</a>]</h2>-->
-<h2>Biography </h2>
-<p>
-	I am a fifth-year PhD candidate in Computer Science at <a href="https://www.cse.cuhk.edu.hk">The Chinese University of Hong Kong (CUHK)</a>, supervised by <a href="https://www.cse.cuhk.edu.hk/irwin.king/home">Prof. Irwin King</a>, <a href="https://en.wikipedia.org/wiki/Joseph_Sung">Prof. Joseph J. Y. Sung</a>, and <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>. Before CUHK, I was a visiting/research student at <a href="https://www.cs.jhu.edu">Johns Hopkins University</a> with <a href="https://www.cs.jhu.edu/~phi/">Prof. Philipp Koehn</a> and a visiting student at the <a href="https://www.cam.ac.uk">University of Cambridge</a>. I received my B.Eng. in Computer Science from <a href="http://en.hit.edu.cn">Harbin Institute of Technology (HIT)</a>.
-</p>
-<p>My research focuses on gigapixel image understanding and multimodal learning, primarily on computational pathology, including whole-slide image representation, pathology foundation model feature adaptation/evaluation, visual compression, and WSI-genomics fusion. My earlier work in NLP/MT studied low-resource word alignment and cross-lingual representation learning.</p>
-
-<p>I welcome collaborations on computational pathology, gigapixel image understanding, multimodal learning, and biomedical AI. Feel free to reach out by email.</p>
 <h2>News</h2>
-<div class="news-container">
-<ul>
-	<li>
-		[03/2026] I was invited to give a seminar talk at <a href="https://puzzlelogic.com">PuzzleLogic</a>! [<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=f947e8cff2908390bcd5f0468e178627" target="_blank" rel="noopener noreferrer">Video</a>]
-	</li>
-	<li>
-		[03/2026] Our collaborative work <a href="https://arxiv.org/abs/2604.27559">RIHA</a> on image-text alignment for radiology report generation was accepted by IEEE JBHI. Congratulations to Yucheng!
-	</li>
-	<li>
-		[01/2026] Our paper on <a href="https://openreview.net/forum?id=HBP9uSEYME">few-shot WSI classification</a> was accepted to <b>ICLR 2026</b>!
-	</li>
-	<li>
-		[11/2025] Our paper on <a href="https://arxiv.org/abs/2511.09853">continual learning for survival prediction</a> was accepted to AAAI 2026. Congratulations to Lucy!
-	</li>
-	<li>
-		[05/2025] I was recognized as an <a href="https://iclr.cc/Conferences/2025/Reviewers">ICLR 2025 Notable Reviewer</a>!
-	</li>
-	<li>
-		[04/2025] Our survey on <a href="https://arxiv.org/abs/2504.04045">pathology foundation models</a> was accepted by IJCAI 2025 Survey Track. See you in Guangzhou!
-	</li>
-	<li>
-		[02/2025] Heading to NTU, Singapore, in March!
-	</li>
-	<li>
-		[02/2025] One paper on <a href="https://cvpr.thecvf.com/virtual/2025/poster/33484">few-shot WSI classification</a> was accepted by CVPR 2025, congratulations to Zhengrui!
-	</li>
-	<li>
-		[10/2024] I was awarded as an IEEE TMI Distinguished Reviewer!
-	</li>
-	<li>
-		[07/2024] I have received the PhD IMPAC Award from CUHK supporting my visit to NTU!
-	</li>
-	<li>
-		[06/2024] One paper was accepted by MICCAI 2024!
-	</li>
-	<li>
-		[05/2024] Our paper on <a href="https://arxiv.org/abs/2406.09696">mixture of multimodal experts</a> was early accepted to MICCAI 2024 (11%)!
-	</li>
+<div class="news-box">
+<ul class="news">
+<li><time>[12/2026]</time><span>I will give a talk on ProgramGen at QingKe Talk (青稞Talk) on December 10! [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>]</span></li>
+<li><time>[12/2026]</time><span>Our work <a href="https://arxiv.org/abs/2612.03336">ProgramGen</a> on scalable environment construction for long-horizon coding agents is out! The <a href="https://github.com/LegoX/ProgramGen">code</a>, tasks, trajectories, and <a href="https://huggingface.co/collections/Lego-X/programgen">model</a> are all public.</span></li>
+<li><time>[03/2026]</time><span>I was invited to give a seminar talk at <a href="https://puzzlelogic.com">PuzzleLogic</a>! [<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=f947e8cff2908390bcd5f0468e178627">Video</a>]</span></li>
+<li><time>[03/2026]</time><span>Our collaborative work <a href="https://arxiv.org/abs/2604.27559">RIHA</a> on image-text alignment for radiology report generation was accepted by IEEE JBHI. Congratulations to Yucheng!</span></li>
+<li><time>[01/2026]</time><span>Our paper on <a href="https://openreview.net/forum?id=HBP9uSEYME">few-shot WSI classification</a> was accepted to <b>ICLR 2026</b>!</span></li>
+<li><time>[11/2025]</time><span>Our paper on <a href="https://arxiv.org/abs/2511.09853">continual learning for survival prediction</a> was accepted to AAAI 2026. Congratulations to Lucy!</span></li>
+<li><time>[05/2025]</time><span>I was recognized as an <a href="https://iclr.cc/Conferences/2025/Reviewers">ICLR 2025 Notable Reviewer</a>!</span></li>
+<li><time>[04/2025]</time><span>Our survey on <a href="https://arxiv.org/abs/2504.04045">pathology foundation models</a> was accepted by IJCAI 2025 Survey Track. See you in Guangzhou!</span></li>
+<li><time>[02/2025]</time><span>Heading to NTU, Singapore, in March!</span></li>
+<li><time>[02/2025]</time><span>One paper on <a href="https://cvpr.thecvf.com/virtual/2025/poster/33484">few-shot WSI classification</a> was accepted by CVPR 2025, congratulations to Zhengrui!</span></li>
+<li><time>[10/2024]</time><span>I was awarded as an IEEE TMI Distinguished Reviewer!</span></li>
+<li><time>[07/2024]</time><span>I have received the PhD IMPAC Award from CUHK supporting my visit to NTU!</span></li>
+<li><time>[06/2024]</time><span>One paper was accepted by MICCAI 2024!</span></li>
+<li><time>[05/2024]</time><span>Our paper on <a href="https://arxiv.org/abs/2406.09696">mixture of multimodal experts</a> was early accepted to MICCAI 2024 (11%)!</span></li>
 </ul>
 </div>
 
+<h2>Selected publications</h2>
+<p class="pub-note" style="color:var(--muted);font-size:15px">* equal contribution. Full list on <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>.</p>
 
+<h3>Coding agents</h3>
+<div class="pub">
+  <div class="th"><img src="./indexpics/programgen.png" alt=""></div><div>
+  <div class="t">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</div>
+  <div class="a"><b>Conghao Xiong</b>*, Chaofan Tao*, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King</div>
+  <div class="v"><b>arXiv 2026</b> <a href="https://arxiv.org/abs/2612.03336">Paper</a><a href="https://github.com/LegoX/ProgramGen">Code</a><a href="https://huggingface.co/collections/Lego-X/programgen">Data and models</a><a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">WeChat article</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/legoreview.png" alt=""></div><div>
+  <div class="t">LegoReview: Scaling Code Review Data with Verification from Pull Request Histories</div>
+  <div class="a">Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, <b>Conghao Xiong</b>, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai</div>
+  <div class="v"><b>arXiv 2026</b> <a href="https://arxiv.org/abs/2612.00862">Paper</a><a href="https://github.com/LegoX/LegoReview">Code</a><a href="https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb">Data and models</a></div>
+</div></div>
 
-<h2>Selected Publications [<a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>]</h2>
-<p><b>*</b> joint first authors</p>
-<table id="tbPublications" width="100%">
-	<tbody>
+<h3>Computational pathology</h3>
+<div class="pub">
+  <div class="th"><img src="./indexpics/mr.png" alt=""></div><div>
+  <div class="t">Exploiting Low-Dimensional Manifold of Features for Few-shot Whole Slide Image Classification</div>
+  <div class="a"><b>Conghao Xiong</b>, Zhengrui Guo, Zhe Xu, Yifei Zhang, Raymond Kai-yu Tong, Si Yong Yeo, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
+  <div class="v"><b>ICLR 2026</b> <a href="https://openreview.net/forum?id=HBP9uSEYME">Paper</a><a href="https://github.com/BearCleverProud/MR-Block">Code</a><a href="https://mp.weixin.qq.com/s/Rl0av0kYWDyVwv6VE49r_A">WeChat article</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/consurv.png" alt=""></div><div>
+  <div class="t">ConSurv: Multimodal Continual Learning for Survival Analysis</div>
+  <div class="a">Dianzhi Yu, <b>Conghao Xiong</b>, Yankai Chen, Wenqian Cui, Xinni Zhang, Yifei Zhang, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
+  <div class="v"><b>AAAI 2026</b> <a href="https://arxiv.org/abs/2511.09853">Paper</a><a href="https://github.com/LucyDYu/ConSurv">Code</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/framework_survey.png" alt=""></div><div>
+  <div class="t">A Survey of Pathology Foundation Model: Progress and Future Directions</div>
+  <div class="a"><b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung</div>
+  <div class="v"><b>IJCAI 2025 Survey Track</b><span class="tag">19.6%</span> <a href="https://arxiv.org/abs/2504.04045">Paper</a><a href="https://github.com/BearCleverProud/AwesomeWSI">Code</a><a href="https://mp.weixin.qq.com/s/PBQdqeAROxizxHFZ1lfLww">WeChat article</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/framework_focus.png" alt=""></div><div>
+  <div class="t">FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification</div>
+  <div class="a">Zhengrui Guo, <b>Conghao Xiong</b>, Jiabo Ma, Qichen Sun, Lishuang Feng, Jinzhuo Wang, Hao Chen</div>
+  <div class="v"><b>CVPR 2025</b> <a href="https://arxiv.org/abs/2411.14743">Paper</a><a href="https://github.com/dddavid4real/FOCUS">Code</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/framework_mome.jpg" alt=""></div><div>
+  <div class="t">MoME: Mixture of Multimodal Experts for Cancer Survival Prediction</div>
+  <div class="a"><b>Conghao Xiong</b>, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King</div>
+  <div class="v"><b>MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2406.09696">Paper</a><a href="https://github.com/BearCleverProud/MoME">Code</a><a href="https://mp.weixin.qq.com/s/NbQuGVXQuGNGMimDWmFs2w">WeChat article</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/framework_takt.jpg" alt=""></div><div>
+  <div class="t">TAKT: Target-Aware Knowledge Transfer for Whole Slide Image Classification</div>
+  <div class="a"><b>Conghao Xiong</b>*, Yi Lin*, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King</div>
+  <div class="v"><b>MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2303.05780">Paper</a><a href="https://github.com/BearCleverProud/TAKT">Code</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/hagmil.jpg" alt=""></div><div>
+  <div class="t">Diagnose Like a Pathologist: Transformer-Enabled Hierarchical Attention-Guided Multiple Instance Learning for Whole Slide Image Classification</div>
+  <div class="a"><b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
+  <div class="v"><b>IJCAI 2023</b><span class="tag">14.8%</span> <a href="https://www.ijcai.org/proceedings/2023/176">Paper</a><a href="https://github.com/BearCleverProud/HAG-MIL">Code</a></div>
+</div></div>
+<div class="pub">
+  <div class="th"><img src="./indexpics/gastric.jpg" alt=""></div><div>
+  <div class="t">Prediction of Gastric Cancer Development from Intestinal Metaplasia Using Deep Learning Model in Gastric Biopsies</div>
+  <div class="a"><b>Conghao Xiong</b>, Ronald C. K. Chan, Hao Chen, Louis H. S. Lau, Irwin King, Joseph J. Y. Sung</div>
+  <div class="v"><b>Gastroenterology 2023</b> <a href="https://www.sciencedirect.com/science/article/pii/S0016508523028494">Paper</a></div>
+</div></div>
 
-	<tr>
-		<td width="270">
-		<img src="./indexpics/mr.png" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="MR-Block framework overview">
-		</td>		
-		<td><a href="https://openreview.net/forum?id=HBP9uSEYME" target="_blank" rel="noopener noreferrer"> Exploiting Low-Dimensional Manifold of Features for Few-shot Whole Slide Image Classification </a><br>
-		<b>Conghao Xiong</b>, Zhengrui Guo, Zhe Xu, Yifei Zhang, Raymond Kai-yu Tong, Si Yong Yeo, Hao Chen, Joseph J. Y. Sung, Irwin King<br>
-		<em>ICLR</em>, 2026.
-		<p class="keywords"><span class="topic-label">Topics:</span> gigapixel image understanding, few-shot learning, pathology foundation model feature adaptation, representation geometry.</p>
-		<p>[<a href="https://github.com/BearCleverProud/MR-Block" target="_blank" rel="noopener noreferrer">Codes</a>][<a href="https://mp.weixin.qq.com/s/Rl0av0kYWDyVwv6VE49r_A" target="_blank" rel="noopener noreferrer">Wechat Article(Chinese)</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
+<h3>Natural language processing</h3>
+<div class="pub">
+  <div class="th"><img src="./indexpics/eegiza.png" alt=""></div><div>
+  <div class="t">Embedding-Enhanced GIZA++: Improving Low-Resource Word Alignment Using Embeddings</div>
+  <div class="a">Kelly Marchisio, <b>Conghao Xiong</b>, Philipp Koehn</div>
+  <div class="v"><b>AMTA 2022</b> <a href="https://aclanthology.org/2022.amta-research.20">Paper</a><a href="https://github.com/kellymarchisio/ee-giza">Code</a></div>
+</div></div>
 
-	<tr>
-		<td width="270">
-		<img src="./indexpics/consurv.png" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="ConSurv framework overview">
-		</td>		
-		<td><a href="https://arxiv.org/abs/2511.09853" target="_blank" rel="noopener noreferrer"> ConSurv: Multimodal Continual Learning for Survival Analysis </a><br>
-		Dianzhi Yu, <b>Conghao Xiong</b>, Yankai Chen, Wenqian Cui, Xinni Zhang, Yifei Zhang, Hao Chen, Joseph J. Y. Sung, Irwin King<br>
-		<em>AAAI</em>, 2026.
-		<p class="keywords"><span class="topic-label">Topics:</span> multimodal learning, continual learning, WSI-genomics fusion, survival analysis.</p>
-		<p>[<a href="https://github.com/LucyDYu/ConSurv" target="_blank" rel="noopener noreferrer">Codes</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/framework_survey.png" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="Pathology foundation model survey overview">
-		</td>		
-		<td><a href="https://arxiv.org/abs/2504.04045" target="_blank" rel="noopener noreferrer"> A Survey of Pathology Foundation Model: Progress and Future Directions </a><br>
-		<b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung<br>
-		<em>IJCAI Survey Track</em>, 2025 <span class="highlight">(19.6%)</span>.
-		<p class="keywords"><span class="topic-label">Topics:</span> pathology foundation models, pretraining, evaluation, biomedical AI.</p>
-		<p>	[<a href="https://github.com/BearCleverProud/AwesomeWSI" target="_blank" rel="noopener noreferrer">Codes</a>][<a href="https://mp.weixin.qq.com/s/PBQdqeAROxizxHFZ1lfLww" target="_blank" rel="noopener noreferrer">Wechat Article(Chinese)</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/framework_focus.png" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="FOCUS framework overview">
-		</td>		
-		<td><a href="https://arxiv.org/abs/2411.14743" target="_blank" rel="noopener noreferrer"> FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification </a><br>
-		Zhengrui Guo, <b>Conghao Xiong</b>, Jiabo Ma, Qichen Sun, Lishuang Feng, Jinzhuo Wang, Hao Chen<br>
-		<em>CVPR</em>, 2025.
-		<p class="keywords"><span class="topic-label">Topics:</span> visual compression, gigapixel image understanding, language-guided patch selection, data-efficient learning.</p>
-		<p>	[<a href="https://github.com/dddavid4real/FOCUS" target="_blank" rel="noopener noreferrer">Codes</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/framework_mome.jpg" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="MoME framework overview">
-		</td>		
-		<td><a href="https://arxiv.org/abs/2406.09696" target="_blank" rel="noopener noreferrer"> MoME: Mixture of Multimodal Experts for Cancer Survival Prediction </a><br>
-		<b>Conghao Xiong</b>, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King <br>
-		<em>MICCAI</em>, 2024 <span class="highlight">(Early Accepted, 11%)</span>.
-		<p class="keywords"><span class="topic-label">Topics:</span> multimodal fusion, mixture-of-experts, WSI-genomics learning, cross-modal interactions.</p>
-		<p>	[<a href="https://github.com/BearCleverProud/MoME" target="_blank" rel="noopener noreferrer">Codes</a>][<a href="https://mp.weixin.qq.com/s/NbQuGVXQuGNGMimDWmFs2w" target="_blank" rel="noopener noreferrer">Wechat Article(Chinese)</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-		
-	<tr>
-		<td width="270">
-		<img src="./indexpics/framework_takt.jpg" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="TAKT framework overview">
-		</td>		
-		<td> <a href="https://arxiv.org/abs/2303.05780" target="_blank" rel="noopener noreferrer">TAKT: Target-Aware Knowledge Transfer for Whole Slide Image Classification </a><br>
-		<b>Conghao Xiong</b><b>*</b>, Yi Lin<b>*</b>, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King <br>
-		<em>MICCAI</em>, 2024.
-		<p class="keywords"><span class="topic-label">Topics:</span> transfer learning, weak supervision, whole-slide image classification, computational pathology.</p>
-		<p>	[<a href="https://github.com/BearCleverProud/TAKT" target="_blank" rel="noopener noreferrer">Codes</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/hagmil.jpg" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="HAG-MIL framework overview">
-		</td>		
-		<td> <a href="https://www.ijcai.org/proceedings/2023/176" target="_blank" rel="noopener noreferrer">Diagnose Like a Pathologist: Transformer-Enabled Hierarchical Attention-Guided Multiple Instance Learning for Whole Slide Image Classification </a> <br>
-			<b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung, Irwin King <br>
-		<em><b>IJCAI</b></em>, 2023 <span class="highlight">(14.8%)</span>.
-		<p class="keywords"><span class="topic-label">Topics:</span> multiple instance learning, transformer attention, hierarchical WSI modeling, interpretability.</p>
-		<p>	[<a href="https://github.com/BearCleverProud/HAG-MIL" target="_blank" rel="noopener noreferrer">Codes</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/gastric.jpg" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="Gastric cancer prediction overview">
-		</td>		
-		<td> <a href="https://www.sciencedirect.com/science/article/pii/S0016508523028494?via%3Dihub" target="_blank" rel="noopener noreferrer">Mo1243 Prediction of Gastric Cancer Development from Intestinal Metaplasia Using Deep Learning Model in Gastric Biopsies </a> <br>
-			<b>Conghao Xiong</b>, Ronald C. K. Chan, Hao Chen, Louis H. S. Lau, Irwin King, Joseph J. Y. Sung <br>
-		<em><b>Gastroenterology</b></em>, 2023.
-		<p class="keywords"><span class="topic-label">Topics:</span> clinical AI, gastric cancer risk prediction, biopsy image analysis, computational pathology.</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-	<tr>
-		<td width="270">
-		<img src="./indexpics/eegiza.png" width="250" style="border: 2px dotted lightgray; border-radius: 10px;" class="center" alt="Embedding-enhanced GIZA++ overview">
-		</td>		
-		<td> <a href="https://aclanthology.org/2022.amta-research.20" target="_blank" rel="noopener noreferrer">Embedding-Enhanced GIZA++: Improving Low-Resource Word Alignment Using Embeddings </a> <br>
-			Kelly Marchisio, <b>Conghao Xiong</b>, Philipp Koehn<br>
-		<em><b>Biennial conference of the Association for Machine Translation in the Americas</b></em>, 2022.
-		<p class="keywords"><span class="topic-label">Topics:</span> NLP, machine translation, word alignment, cross-lingual representation learning.</p>
-		<p>	[<a href="https://github.com/kellymarchisio/ee-giza" target="_blank" rel="noopener noreferrer">Codes</a>]</p>
-		</td>
-	</tr>
-	<tr class="spacer-row"><td colspan="2">&nbsp;</td></tr>
-
-</tbody></table>
-
-<h2>Academic Services</h2>
-<ul>
-	<li>
-		<b>Conference Reviews:</b><br>
-			International Conference on Machine Learning (<b>ICML</b>)<br>
-			International Conference on Learning Representations (<b>ICLR</b>)<br>
-			Conference on Neural Information Processing Systems (<b>NeurIPS</b>)<br>
-			Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>)<br>
-			International Conference on Computer Vision (<b>ICCV</b>)<br>
-			International Conference on Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>)<br>
-			European Conference on Computer Vision (<b>ECCV</b>)<br>
-			International Joint Conference on Artificial Intelligence (<b>IJCAI</b>)<br>
-			ACM International Conference on Web Search and Data Mining (<b>WSDM</b>)<br>
-			European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (<b>ECML-PKDD</b>)<br>
-		<p style="margin-top:3px"></p>
-	</li>
-	<li>
-		<b>Journal Reviews:</b><br>
-			International Journal of Computer Vision (<b>IJCV</b>) <br>
-			IEEE Transactions on Medical Imaging (<b>TMI</b>) (<b>Distinguished Reviewer</b>) <br>
-			Medical Image Analysis (<b>MedIA</b>) <br>
-			Information Fusion <br>
-			IEEE Journal of Biomedical and Health Informatics (<b>IEEE JBHI</b>)<br>
-			International Journal of Data Science and Analytics (<b>JDSA</b>)<br>
-			IEEE Transactions on Neural Networks and Learning Systems (<b>TNNLS</b>)
-		<p style="margin-top:3px"></p>		
-	</li>
+<h2>Talks</h2>
+<ul class="news">
+  <li><time>[12/2026]</time><span>ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents. QingKe Talk (青稞Talk) [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>].</span></li>
+  <li><time>[03/2026]</time><span>Exploiting Structure Beyond Labels for Data-Efficient Computational Pathology. PuzzleLogic (<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/">video</a>).</span></li>
 </ul>
 
-<h2>Talks and Presentations</h2>
-<table id="tbTalk" width="100%">
-	<tbody>
-		<tr>
-			<td> PuzzleLogic</td><td> 2026</td><td>Exploiting Structure Beyond Labels for Data-Efficient Computational Pathology [<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=f947e8cff2908390bcd5f0468e178627" target="_blank" rel="noopener noreferrer">Video</a>]</td>
-		</tr>
-	</tbody>
-</table>
+<h2>Academic services</h2>
+<h3>Conference reviews</h3>
+<ul class="svc">
+  <li>International Conference on Machine Learning (<b>ICML</b>)</li>
+  <li>International Conference on Learning Representations (<b>ICLR</b>) <a class="tag" href="https://iclr.cc/Conferences/2025/Reviewers">Notable Reviewer 2025</a></li>
+  <li>Conference on Neural Information Processing Systems (<b>NeurIPS</b>)</li>
+  <li>Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>)</li>
+  <li>International Conference on Computer Vision (<b>ICCV</b>)</li>
+  <li>International Conference on Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>)</li>
+  <li>European Conference on Computer Vision (<b>ECCV</b>)</li>
+  <li>International Joint Conference on Artificial Intelligence (<b>IJCAI</b>)</li>
+  <li>ACM International Conference on Web Search and Data Mining (<b>WSDM</b>)</li>
+  <li>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (<b>ECML-PKDD</b>)</li>
+</ul>
+<h3>Journal reviews</h3>
+<ul class="svc">
+  <li>International Journal of Computer Vision (<b>IJCV</b>)</li>
+  <li>IEEE Transactions on Medical Imaging (<b>TMI</b>) <span class="tag">Distinguished Reviewer</span></li>
+  <li>Medical Image Analysis (<b>MedIA</b>)</li>
+  <li>Information Fusion</li>
+  <li>IEEE Journal of Biomedical and Health Informatics (<b>IEEE JBHI</b>)</li>
+  <li>International Journal of Data Science and Analytics (<b>JDSA</b>)</li>
+  <li>IEEE Transactions on Neural Networks and Learning Systems (<b>TNNLS</b>)</li>
+</ul>
 
 <h2>Teaching</h2>
-<table id="tbTeaching" width="100%">
-	<tbody>
-		<tr>
-			<td> CUHK</td><td> 2022</td><td>Spring</td><td>Computers and Society (CSCI3250)</td>
-		</tr>
-		<tr>
-			<td> CUHK</td><td> 2021</td><td>Fall</td><td>Introduction to Python (CSCI2040)</td>
-		</tr>
-	</tbody>
-</table>
+<ul class="news">
+  <li><time>[2022]</time><span>CUHK, Spring: Computers and Society (CSCI3250)</span></li>
+  <li><time>[2021]</time><span>CUHK, Fall: Introduction to Python (CSCI2040)</span></li>
+</ul>
 
-<div id="footer">
-	<div id="footer-text"></div>
-</div>
-<div class="footer-extra">
-	<div id="clustrmaps-widget">
-		<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=nAQYA8dN8njRJTQhGwTqNoBvxWidtEsyvDXbWCwbp_Q"></script>
-	</div>
-	<p>&copy; Conghao Xiong | Last updated: May 2026</p>
-</div>
+<footer>Last updated December 2026.</footer>
 
-
-</div>
-
+</main>
 </body>
 </html>
