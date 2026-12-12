@@ -92,6 +92,24 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--rule);
   h1 { font-size: 24px; }
   ul.news time { flex-basis: 74px; font-size: 14.5px; }
 }
+/* v8: ink blue, serif, paper ground; one highlighter stroke under the name */
+:root { --text: #1c2233; --muted: #5d6475; --rule: #e2e0d6; --link: #1b3a9c; --accent: #1b3a9c; --accent-wash: #eceef6; }
+body { background: #faf9f4; font: 17.5px/1.62 "Iowan Old Style", "Source Serif 4", Charter, Georgia, "Noto Serif SC", "Songti SC", serif; }
+h1 { font-family: "Bodoni 72", "Bodoni Moda", Didot, "Iowan Old Style", serif; font-size: 44px; font-weight: 700; letter-spacing: 0; color: var(--accent);
+  width: fit-content; padding: 0 6px; margin-left: -6px; background: linear-gradient(transparent 60%, #ffe04a 60%, #ffe04a 90%, transparent 90%); }
+.affil { margin-top: 8px; }
+h2 { font-size: 23px; font-weight: 700; color: var(--accent); }
+h2::before { display: none; }
+h2 { border-bottom: 1.5px solid var(--accent); padding-bottom: 6px; display: block; }
+h3 { font-size: 17.5px; }
+.links a { background: transparent; border: 1px solid #c9cfe6; border-radius: 6px; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14px; }
+.links a:hover { background: var(--accent-wash); }
+.news-box { background: #f3f2ea; border-radius: 6px; }
+ul.news time { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; }
+.pub .th { border-radius: 4px; background: #fff; box-shadow: 0 0 0 1px var(--rule); }
+.pub .a, .pub .v { font-size: 15.5px; }
+.tag { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+@media (max-width: 560px) { h1 { font-size: 32px; } }
 </style>
 </head>
 <body>
