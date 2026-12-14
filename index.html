@@ -15,109 +15,108 @@
 <link rel="shortcut icon" href="./pic/github_s.jpg">
 <style>
 :root {
-  --text: #1d2129;
-  --muted: #646b78;
-  --rule: #e5e7eb;
-  --link: #1a56b8;
+  --text: #1c2233;
+  --muted: #575f70;
+  --rule: #e2e0d6;
+  --link: #1b3a9c;
+  --sans: -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: #fff;
+  background: #faf9f4;
   color: var(--text);
-  font: 16.5px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  font: 18px/1.6 "Iowan Old Style", "Source Serif 4", Charter, Georgia, "Noto Serif SC", "Songti SC", serif;
   -webkit-font-smoothing: antialiased;
 }
-main { max-width: 800px; margin: 0 auto; padding: 56px 24px 64px; }
-a { color: var(--link); text-decoration: none; }
-a:hover { text-decoration: underline; }
-a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-
-header { display: flex; align-items: center; gap: 28px; }
-header img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; flex: none; }
-h1 { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 650; }
-.affil { margin: 4px 0 0; color: var(--muted); }
-.links { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 2px 16px; }
-
-h2 { margin: 44px 0 12px; font-size: 20px; font-weight: 650; }
-h3 { margin: 22px 0 6px; font-size: 16.5px; font-weight: 650; }
+main { max-width: 944px; margin: auto; padding: 46px 24px 64px; }
+a { color: var(--link); text-decoration: none; text-underline-offset: .19em; transition: color .15s; }
+a:hover { text-decoration: underline; color: #102768; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 p { margin: 0 0 12px; }
-.bio { margin-top: 32px; }
-
-ul.news { list-style: none; margin: 0; padding: 0; }
-ul.news li { display: flex; gap: 14px; padding: 3px 0; }
-ul.news time { flex: 0 0 78px; color: var(--muted); font-variant-numeric: tabular-nums; }
-details summary { cursor: pointer; color: var(--muted); margin-top: 6px; }
-
-.pub { margin: 0 0 14px; }
-.pub .t { font-weight: 600; }
-.pub .a, .pub .v { color: var(--muted); font-size: 15px; }
-.pub .a b { color: var(--text); font-weight: 600; }
-.pub .v a { margin-left: 10px; }
-
-.rows p { margin: 0 0 6px; }
-.svc { margin: 0; padding-left: 20px; }
-.svc li { padding: 1px 0; }
-.svc b { font-weight: 600; }
-a.tag:hover { text-decoration: none; filter: brightness(0.96); }
-.news-box { height: 236px; overflow-y: auto; padding: 10px 14px; background: #f7f8fa; border-radius: 10px; }
-@media (max-width: 560px) { .news-box { height: 300px; padding: 8px 10px; } }
-
-/* v7 accents */
-:root { --accent: #1f3fbf; --accent-wash: #eef1fc; --tag: #a15c00; --tag-wash: #fff3e0; }
-header { padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
-header img { width: 140px; height: 140px; border-radius: 50%; object-position: 50% 50%; box-shadow: 0 0 0 1px var(--rule); }
-h1 { font-size: 34px; letter-spacing: -0.015em; font-weight: 700; }
-.affil { font-size: 16.5px; }
-.links a { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px 3px 7px; border-radius: 8px; background: var(--accent-wash); color: var(--accent); font-size: 14.5px; font-weight: 500; }
-.links a:hover { background: #e0e6fb; text-decoration: none; }
-.links img { width: 16px; height: 16px; border-radius: 3px; box-shadow: none; object-fit: contain; }
-.links { gap: 6px; margin-top: 14px; }
-h2 { display: flex; align-items: center; gap: 10px; }
-h2::before { content: ""; width: 4px; height: 20px; border-radius: 2px; background: var(--accent); }
-h3 { color: var(--accent); }
-ul.news time { color: var(--accent); font-weight: 500; white-space: nowrap; }
-.pub { display: grid; grid-template-columns: 132px 1fr; gap: 18px; align-items: start; padding: 12px 0; margin: 0; border-top: 1px solid var(--rule); }
-h3 + .pub { border-top: 0; }
-.pub .th { width: 132px; height: 84px; border-radius: 8px; background: #f5f6f8; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.pub .th img { width: 100%; height: 100%; object-fit: contain; padding: 4px; mix-blend-mode: multiply; }
-.pub .th.word { background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; }
-.pub .v b { color: var(--text); font-weight: 650; }
-.tag { margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: var(--tag-wash); color: var(--tag); font-size: 12.5px; font-weight: 600; }
-@media (max-width: 560px) {
-  header img { width: 92px; height: 92px; border-radius: 50%; }
-  h1 { font-size: 26px; }
-  .pub { grid-template-columns: 1fr; gap: 8px; }
-  .pub .th { width: 100%; height: 150px; }
+header { display: flex; align-items: center; gap: 32px; padding-bottom: 30px; border-bottom: 1px solid var(--rule); }
+header > img { width: 150px; height: 150px; flex: none; border-radius: 50%; object-fit: cover; }
+h1 {
+  font: bold 54px/1.12 "Bodoni 72", "Bodoni Moda", Didot, "Iowan Old Style", serif;
+  color: var(--link); width: fit-content; margin: 0 0 0 -5px; padding: 0 5px;
+  background: linear-gradient(transparent 70%, #ffe478 70% 89%, transparent 89%);
 }
-footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
-
-@media (max-width: 560px) {
-  main { padding: 32px 18px 48px; }
-  header { gap: 18px; }
-  header img { width: 92px; height: 92px; border-radius: 50%; }
-  h1 { font-size: 24px; }
-  ul.news time { flex-basis: 74px; font-size: 14.5px; }
+.affil { margin: 8px 0 0; color: var(--muted); }
+.links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px 19px; }
+.links a { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1.7 var(--sans); }
+.links svg { width: 17px; height: 17px; }
+.bio { margin-top: 30px; }
+h2, h3 { color: var(--link); line-height: 1.3; }
+h2 { margin: 39px 0 12px; font-size: 26px; border-bottom: 1px solid #b9c3d9; padding-bottom: 8px; }
+h3 { margin: 25px 0 4px; font-size: 20px; }
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: grid; grid-template-columns: 82px 1fr; gap: 16px; padding: 5px 0; }
+.news time { color: var(--link); font: 500 14px/2 var(--sans); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.news-box { position: relative; }
+.news-scroll { max-height: 252px; overflow-y: auto; padding-right: 24px; }
+.news-scroll { scrollbar-color: #7184b6 #e4e5e6; scrollbar-width: thin; }
+.news-box.enhanced::after {
+  content: ""; position: absolute; top: 0; bottom: 0; right: 3px; width: 3px; pointer-events: none;
+  background: linear-gradient(#7184b6, #7184b6) 0 var(--position) / 100% var(--size) no-repeat, #e4e5e6;
+  border-radius: 3px;
 }
-/* v8: ink blue, serif, paper ground; one highlighter stroke under the name */
-:root { --text: #1c2233; --muted: #5d6475; --rule: #e2e0d6; --link: #1b3a9c; --accent: #1b3a9c; --accent-wash: #eceef6; }
-body { background: #faf9f4; font: 17.5px/1.62 "Iowan Old Style", "Source Serif 4", Charter, Georgia, "Noto Serif SC", "Songti SC", serif; }
-h1 { font-family: "Bodoni 72", "Bodoni Moda", Didot, "Iowan Old Style", serif; font-size: 44px; font-weight: 700; letter-spacing: 0; color: var(--accent);
-  width: fit-content; padding: 0 6px; margin-left: -6px; background: linear-gradient(transparent 60%, #ffe04a 60%, #ffe04a 90%, transparent 90%); }
-.affil { margin-top: 8px; }
-h2 { font-size: 23px; font-weight: 700; color: var(--accent); }
-h2::before { display: none; }
-h2 { border-bottom: 1.5px solid var(--accent); padding-bottom: 6px; display: block; }
-h3 { font-size: 17.5px; }
-.links a { background: transparent; border: 1px solid #c9cfe6; border-radius: 6px; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14px; }
-.links a:hover { background: var(--accent-wash); }
-.news-box { background: #f3f2ea; border-radius: 6px; }
-ul.news time { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; }
-.pub .th { border-radius: 4px; background: #fff; box-shadow: 0 0 0 1px var(--rule); }
-.pub .a, .pub .v { font-size: 15.5px; }
-.pub .v a { white-space: nowrap; }
-.tag { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background: transparent; color: var(--accent); border: 1px solid #c9cfe6; font-weight: 500; }
-@media (max-width: 560px) { h1 { font-size: 32px; } }
+.pub { display: grid; grid-template-columns: minmax(185px, 26%) 1fr; gap: 26px; padding: 22px 0; }
+.pub + .pub { border-top: 1px solid var(--rule); }
+.th { display: block; background: white; border: 1px solid var(--rule); border-radius: 4px; height: 148px; padding: 5px; cursor: zoom-in; transition: border-color .15s; }
+.th:hover { border-color: #7184b6; }
+.th img { width: 100%; height: 100%; object-fit: contain; }
+.t { font-size: 20px; font-weight: bold; line-height: 1.31; text-wrap: pretty; }
+.a, .v, .pub-note { font-size: 16px; color: var(--muted); line-height: 1.5; }
+.a { margin: 7px 0 9px; }
+.a b { white-space: nowrap; }
+.a b { color: var(--text); }
+.v { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 8px; }
+.v b { font: 600 12.5px/1.6 var(--sans); padding: 1px 7px; border-radius: 4px; margin-right: 3px; color: #304e82; background: #e8edf5; }
+.v b.arxiv { color: #904534; background: #f6e9e2; }
+.v b.iclr, .v b.miccai { color: #236356; background: #e2efe9; }
+.v b.aaai, .v b.ijcai { color: #604876; background: #eee9f3; }
+.v a { white-space: nowrap; }
+.v a + a::before { content: "·"; display: inline-block; margin-right: 8px; color: #82889a; }
+.svc { padding-left: 21px; margin: 8px 0; }
+.svc li { padding: 2px 0; }
+.svc li::marker { color: #8693b0; }
+.tag { display: inline-block; color: var(--link); font: 500 13px/1.5 var(--sans); border: 1px solid #c9cfe6; border-radius: 4px; padding: 0 6px; }
+.svc .tag { margin-left: 6px; }
+footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
+dialog { padding: 12px; border: 0; border-radius: 6px; background: white; max-width: 94vw; }
+dialog::backdrop { background: #131b30bb; }
+dialog img { display: block; max-width: 100%; max-height: 74vh; margin: auto; }
+dialog form { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; font-size: 15px; }
+dialog button { cursor: pointer; background: transparent; color: var(--link); border: 0; font-size: 26px; padding: 0 8px; }
+@media (max-width: 740px) {
+  header { gap: 22px; }
+  header > img { width: 116px; height: 116px; }
+  h1 { font-size: 39px; }
+  .links { gap: 6px 14px; }
+  .th { height: 108px; }
+  .t { font-size: 18px; }
+  .pub { grid-template-columns: 140px 1fr; gap: 17px; }
+}
+@media (max-width: 580px) {
+  body { font-size: 17px; }
+  main { padding: 30px 19px 48px; }
+  header { display: grid; grid-template-columns: 23vw 1fr; gap: 16px; padding-bottom: 19px; }
+  header > div { display: contents; }
+  header > img { width: 23vw; height: 23vw; }
+  h1 { font-size: clamp(26px, 8.5vw, 39px); }
+  .affil { font-size: 15px; line-height: 1.4; margin-top: 5px; }
+  .links { grid-column: 1/-1; margin: 0; justify-content: center; gap: 5px 16px; }
+  .links a { font-size: 13px; }
+  .bio { margin-top: 22px; }
+  h2 { font-size: 24px; margin-top: 36px; }
+  h3 { font-size: 19px; }
+  .news-scroll { max-height: 300px; padding-right: 15px; }
+  .news li { grid-template-columns: 65px 1fr; gap: 9px; }
+  .news time { font-size: 12.5px; }
+  .pub { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .th { height: 165px; }
+  .a, .v { font-size: 15px; }
+}
 </style>
 </head>
 <body>
@@ -126,122 +125,123 @@ ul.news time { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; 
 <header>
   <img src="./pic/avatar.jpg" alt="Conghao Xiong">
   <div>
-    <h1>Conghao Xiong</h1>
-    <p class="affil">Researcher, Huawei Hong Kong Research Center</p>
+    <div><h1>Conghao Xiong</h1>
+    <p class="affil">Researcher, Huawei Hong Kong Research Center</p></div>
     <p class="links">
-      <a href="mailto:conghao.xiong@gmail.com">✉ Email</a>
-      <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao"><img src="./pic/google_scholar.png" alt="">Google Scholar</a>
-      <a href="https://github.com/BearCleverProud"><img src="./pic/github_s.jpg" alt="">GitHub</a>
-      <a href="https://huggingface.co/Conghao97"><img src="./pic/hf_s.png" alt="">Hugging Face</a>
-      <a href="https://www.linkedin.com/in/conghao-xiong-cuhk/"><img src="./pic/LinkedIn_s.png" alt="">LinkedIn</a>
+      <a href="mailto:conghao.xiong@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+      <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"/></svg>Google Scholar</a>
+      <a href="https://github.com/BearCleverProud"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 22v-4c-5 2-5-3-7-3m13 7v-4q0-1-1-2c5-.5 7-3 7-7q0-2-2-4V2l-4 2q-3-1-6 0L5 2v3Q3 7 3 9c0 4 2 6.5 7 7q-1 1-1 2"/></svg>GitHub</a>
+      <a href="https://huggingface.co/Conghao97"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="11" r="9"/><path d="M9 9h.1M15 9h.1M9 13q3 4 6 0M2 15l4 2-1-3q5 3 5 7M22 15l-4 2 1-3q-5 3-5 7" stroke-linecap="round"/></svg>Hugging Face</a>
+      <a href="https://www.linkedin.com/in/conghao-xiong-cuhk/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v8M7 6v1M11 10v8m0-5c0-4 6-4 6 0v5" stroke-width="2.2"/></svg>LinkedIn</a>
     </p>
   </div>
 </header>
 
 <section class="bio">
-  <p>I am currently a researcher at the Language Model Lab, Huawei Hong Kong Research Center, working on coding agents. I am interested in how to train LLM agents for long-horizon tasks: the environments, the data, and the evaluation they need. I am part of <a href="https://intellegox.net/">LegoX</a>, an open-source team building agentic data, training frameworks, benchmarks, and models.</p>
+  <p>I am currently a researcher at the Language Model Lab, Huawei Hong Kong Research Center, working on <strong>coding agents</strong>. I am interested in how to train LLM agents for <strong>long-horizon tasks</strong>: the environments, the data, and the evaluation they need. I am part of <a href="https://intellegox.net/">LegoX</a>, an open-source team building agentic data, training frameworks, benchmarks, and models.</p>
   <p>I received my Ph.D. from <a href="https://www.cse.cuhk.edu.hk">The Chinese University of Hong Kong</a>, supervised by <a href="https://www.cse.cuhk.edu.hk/irwin.king/home">Prof. Irwin King</a>, <a href="https://en.wikipedia.org/wiki/Joseph_Sung">Prof. Joseph J. Y. Sung</a>, and <a href="https://cse.hkust.edu.hk/~jhc/">Prof. Hao Chen</a>, where I worked on computational pathology. I received my B.Eng. from <a href="http://en.hit.edu.cn">Harbin Institute of Technology</a>.</p>
 </section>
 
-<h2>News</h2>
+<h2 id="news-title">News</h2>
 <div class="news-box">
+<div class="news-scroll" tabindex="0" role="region" aria-labelledby="news-title">
 <ul class="news">
-<li><time>[12/2026]</time><span>I gave a talk on ProgramGen at QingKe Talk (青稞Talk). [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>]</span></li>
-<li><time>[12/2026]</time><span>Our work <a href="https://arxiv.org/abs/2612.03336">ProgramGen</a> on scalable environment construction for long-horizon coding agents is out! The <a href="https://github.com/LegoX/ProgramGen">code</a>, tasks, trajectories, and <a href="https://huggingface.co/collections/Lego-X/programgen">model</a> are all public.</span></li>
-<li><time>[03/2026]</time><span>I was invited to give a seminar talk at <a href="https://puzzlelogic.com">PuzzleLogic</a>! [<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=f947e8cff2908390bcd5f0468e178627">Video</a>]</span></li>
-<li><time>[03/2026]</time><span>Our collaborative work <a href="https://arxiv.org/abs/2604.27559">RIHA</a> on image-text alignment for radiology report generation was accepted by IEEE JBHI. Congratulations to Yucheng!</span></li>
-<li><time>[01/2026]</time><span>Our paper on <a href="https://openreview.net/forum?id=HBP9uSEYME">few-shot WSI classification</a> was accepted to <b>ICLR 2026</b>!</span></li>
-<li><time>[11/2025]</time><span>Our paper on <a href="https://arxiv.org/abs/2511.09853">continual learning for survival prediction</a> was accepted to AAAI 2026. Congratulations to Lucy!</span></li>
-<li><time>[05/2025]</time><span>I was recognized as an <a href="https://iclr.cc/Conferences/2025/Reviewers">ICLR 2025 Notable Reviewer</a>!</span></li>
-<li><time>[04/2025]</time><span>Our survey on <a href="https://arxiv.org/abs/2504.04045">pathology foundation models</a> was accepted by IJCAI 2025 Survey Track. See you in Guangzhou!</span></li>
-<li><time>[02/2025]</time><span>Heading to NTU, Singapore, in March!</span></li>
-<li><time>[02/2025]</time><span>One paper on <a href="https://cvpr.thecvf.com/virtual/2025/poster/33484">few-shot WSI classification</a> was accepted by CVPR 2025, congratulations to Zhengrui!</span></li>
-<li><time>[10/2024]</time><span>I was awarded as an IEEE TMI Distinguished Reviewer!</span></li>
-<li><time>[07/2024]</time><span>I have received the PhD IMPAC Award from CUHK supporting my visit to NTU!</span></li>
-<li><time>[06/2024]</time><span>One paper was accepted by MICCAI 2024!</span></li>
-<li><time>[05/2024]</time><span>Our paper on <a href="https://arxiv.org/abs/2406.09696">mixture of multimodal experts</a> was early accepted to MICCAI 2024 (11%)!</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span>I gave a talk on ProgramGen at QingKe Talk (青稞Talk). [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>]</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span>Our work <a href="https://arxiv.org/abs/2612.03336">ProgramGen</a> on scalable environment construction for long-horizon coding agents is out! The <a href="https://github.com/LegoX/ProgramGen">code</a>, tasks, trajectories, and <a href="https://huggingface.co/collections/Lego-X/programgen">model</a> are all public.</span></li>
+<li><time datetime="2026-03">Mar 2026</time><span>I was invited to give a seminar talk at <a href="https://puzzlelogic.com">PuzzleLogic</a>! [<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/?spm_id_from=333.1387.homepage.video_card.click&amp;vd_source=f947e8cff2908390bcd5f0468e178627">Video</a>]</span></li>
+<li><time datetime="2026-03">Mar 2026</time><span>Our collaborative work <a href="https://arxiv.org/abs/2604.27559">RIHA</a> on image-text alignment for radiology report generation was accepted by IEEE JBHI. Congratulations to Yucheng!</span></li>
+<li><time datetime="2026-01">Jan 2026</time><span>Our paper on <a href="https://openreview.net/forum?id=HBP9uSEYME">few-shot WSI classification</a> was accepted to <b>ICLR 2026</b>!</span></li>
+<li><time datetime="2025-11">Nov 2025</time><span>Our paper on <a href="https://arxiv.org/abs/2511.09853">continual learning for survival prediction</a> was accepted to AAAI 2026. Congratulations to Lucy!</span></li>
+<li><time datetime="2025-05">May 2025</time><span>I was recognized as an <a href="https://iclr.cc/Conferences/2025/Reviewers">ICLR 2025 Notable Reviewer</a>!</span></li>
+<li><time datetime="2025-04">Apr 2025</time><span>Our survey on <a href="https://arxiv.org/abs/2504.04045">pathology foundation models</a> was accepted by IJCAI 2025 Survey Track. See you in Guangzhou!</span></li>
+<li><time datetime="2025-02">Feb 2025</time><span>Heading to NTU, Singapore, in March!</span></li>
+<li><time datetime="2025-02">Feb 2025</time><span>One paper on <a href="https://cvpr.thecvf.com/virtual/2025/poster/33484">few-shot WSI classification</a> was accepted by CVPR 2025, congratulations to Zhengrui!</span></li>
+<li><time datetime="2024-10">Oct 2024</time><span>I was awarded as an IEEE TMI Distinguished Reviewer!</span></li>
+<li><time datetime="2024-07">Jul 2024</time><span>I have received the PhD IMPAC Award from CUHK supporting my visit to NTU!</span></li>
+<li><time datetime="2024-06">Jun 2024</time><span>One paper was accepted by MICCAI 2024!</span></li>
+<li><time datetime="2024-05">May 2024</time><span>Our paper on <a href="https://arxiv.org/abs/2406.09696">mixture of multimodal experts</a> was early accepted to MICCAI 2024 (11%)!</span></li>
 </ul>
-</div>
+</div></div>
 
 <h2>Selected publications</h2>
-<p class="pub-note" style="color:var(--muted);font-size:15px">* equal contribution. Full list on <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>.</p>
+<p class="pub-note">* equal contribution. Full list on <a href="https://scholar.google.com/citations?user=OXKSw-cAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>.</p>
 
 <h3>Coding agents</h3>
 <div class="pub">
-  <div class="th"><img src="./indexpics/programgen.png" alt=""></div><div>
+  <a class="th" href="./indexpics/programgen.png"><img src="./indexpics/programgen.png" alt="Enlarge figure"></a><div>
   <div class="t">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</div>
   <div class="a"><b>Conghao Xiong</b>*, Chaofan Tao*, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King</div>
-  <div class="v"><b>arXiv 2026</b> <a href="https://arxiv.org/abs/2612.03336">Paper</a><a href="https://github.com/LegoX/ProgramGen">Code</a><a href="https://huggingface.co/collections/Lego-X/programgen">Data and models</a><a href="https://programgen-public-docs.pages.dev/">Docs</a><a href="https://intellegox.net/blog/programgen/">Blog</a><a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">WeChat article</a></div>
+  <div class="v"><b class="arxiv">arXiv 2026</b> <a href="https://arxiv.org/abs/2612.03336">Paper</a><a href="https://github.com/LegoX/ProgramGen">Code</a><a href="https://huggingface.co/collections/Lego-X/programgen">Data and models</a><a href="https://programgen-public-docs.pages.dev/">Docs</a><a href="https://intellegox.net/blog/programgen/">Blog</a><a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">WeChat article</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/legoreview.png" alt=""></div><div>
+  <a class="th" href="./indexpics/legoreview.png"><img src="./indexpics/legoreview.png" alt="Enlarge figure"></a><div>
   <div class="t">LegoReview: Scaling Code Review Data with Verification from Pull Request Histories</div>
   <div class="a">Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, <b>Conghao Xiong</b>, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai</div>
-  <div class="v"><b>arXiv 2026</b> <a href="https://arxiv.org/abs/2612.00862">Paper</a><a href="https://github.com/LegoX/LegoReview">Code</a><a href="https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb">Data and models</a></div>
+  <div class="v"><b class="arxiv">arXiv 2026</b> <a href="https://arxiv.org/abs/2612.00862">Paper</a><a href="https://github.com/LegoX/LegoReview">Code</a><a href="https://huggingface.co/collections/Lego-X/legoreview-6ae3817be62c45404407dfdb">Data and models</a></div>
 </div></div>
 
 <h3>Computational pathology</h3>
 <div class="pub">
-  <div class="th"><img src="./indexpics/mr.png" alt=""></div><div>
+  <a class="th" href="./indexpics/mr.png"><img src="./indexpics/mr.png" alt="Enlarge figure"></a><div>
   <div class="t">Exploiting Low-Dimensional Manifold of Features for Few-shot Whole Slide Image Classification</div>
   <div class="a"><b>Conghao Xiong</b>, Zhengrui Guo, Zhe Xu, Yifei Zhang, Raymond Kai-yu Tong, Si Yong Yeo, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
-  <div class="v"><b>ICLR 2026</b> <a href="https://openreview.net/forum?id=HBP9uSEYME">Paper</a><a href="https://github.com/BearCleverProud/MR-Block">Code</a><a href="https://mp.weixin.qq.com/s/Rl0av0kYWDyVwv6VE49r_A">WeChat article</a></div>
+  <div class="v"><b class="iclr">ICLR 2026</b> <a href="https://openreview.net/forum?id=HBP9uSEYME">Paper</a><a href="https://github.com/BearCleverProud/MR-Block">Code</a><a href="https://mp.weixin.qq.com/s/Rl0av0kYWDyVwv6VE49r_A">WeChat article</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/consurv.png" alt=""></div><div>
+  <a class="th" href="./indexpics/consurv.png"><img src="./indexpics/consurv.png" alt="Enlarge figure"></a><div>
   <div class="t">ConSurv: Multimodal Continual Learning for Survival Analysis</div>
   <div class="a">Dianzhi Yu, <b>Conghao Xiong</b>, Yankai Chen, Wenqian Cui, Xinni Zhang, Yifei Zhang, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
-  <div class="v"><b>AAAI 2026</b> <a href="https://arxiv.org/abs/2511.09853">Paper</a><a href="https://github.com/LucyDYu/ConSurv">Code</a></div>
+  <div class="v"><b class="aaai">AAAI 2026</b> <a href="https://arxiv.org/abs/2511.09853">Paper</a><a href="https://github.com/LucyDYu/ConSurv">Code</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/framework_survey.png" alt=""></div><div>
+  <a class="th" href="./indexpics/framework_survey.png"><img src="./indexpics/framework_survey.png" alt="Enlarge figure"></a><div>
   <div class="t">A Survey of Pathology Foundation Model: Progress and Future Directions</div>
   <div class="a"><b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung</div>
-  <div class="v"><b>IJCAI 2025 Survey Track</b><span class="tag">19.6%</span> <a href="https://arxiv.org/abs/2504.04045">Paper</a><a href="https://github.com/BearCleverProud/AwesomeWSI">Code</a><a href="https://mp.weixin.qq.com/s/PBQdqeAROxizxHFZ1lfLww">WeChat article</a></div>
+  <div class="v"><b class="ijcai">IJCAI 2025 Survey Track</b><span class="tag">19.6%</span> <a href="https://arxiv.org/abs/2504.04045">Paper</a><a href="https://github.com/BearCleverProud/AwesomeWSI">Code</a><a href="https://mp.weixin.qq.com/s/PBQdqeAROxizxHFZ1lfLww">WeChat article</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/framework_focus.png" alt=""></div><div>
+  <a class="th" href="./indexpics/framework_focus.png"><img src="./indexpics/framework_focus.png" alt="Enlarge figure"></a><div>
   <div class="t">FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification</div>
   <div class="a">Zhengrui Guo, <b>Conghao Xiong</b>, Jiabo Ma, Qichen Sun, Lishuang Feng, Jinzhuo Wang, Hao Chen</div>
-  <div class="v"><b>CVPR 2025</b> <a href="https://arxiv.org/abs/2411.14743">Paper</a><a href="https://github.com/dddavid4real/FOCUS">Code</a></div>
+  <div class="v"><b class="cvpr">CVPR 2025</b> <a href="https://arxiv.org/abs/2411.14743">Paper</a><a href="https://github.com/dddavid4real/FOCUS">Code</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/framework_mome.jpg" alt=""></div><div>
+  <a class="th" href="./indexpics/framework_mome.jpg"><img src="./indexpics/framework_mome.jpg" alt="Enlarge figure"></a><div>
   <div class="t">MoME: Mixture of Multimodal Experts for Cancer Survival Prediction</div>
   <div class="a"><b>Conghao Xiong</b>, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King</div>
-  <div class="v"><b>MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2406.09696">Paper</a><a href="https://github.com/BearCleverProud/MoME">Code</a><a href="https://mp.weixin.qq.com/s/NbQuGVXQuGNGMimDWmFs2w">WeChat article</a></div>
+  <div class="v"><b class="miccai">MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2406.09696">Paper</a><a href="https://github.com/BearCleverProud/MoME">Code</a><a href="https://mp.weixin.qq.com/s/NbQuGVXQuGNGMimDWmFs2w">WeChat article</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/framework_takt.jpg" alt=""></div><div>
+  <a class="th" href="./indexpics/framework_takt.jpg"><img src="./indexpics/framework_takt.jpg" alt="Enlarge figure"></a><div>
   <div class="t">TAKT: Target-Aware Knowledge Transfer for Whole Slide Image Classification</div>
   <div class="a"><b>Conghao Xiong</b>*, Yi Lin*, Hao Chen, Hao Zheng, Dong Wei, Yefeng Zheng, Joseph J. Y. Sung, Irwin King</div>
-  <div class="v"><b>MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2303.05780">Paper</a><a href="https://github.com/BearCleverProud/TAKT">Code</a></div>
+  <div class="v"><b class="miccai">MICCAI 2024</b><span class="tag">Early accept</span> <a href="https://arxiv.org/abs/2303.05780">Paper</a><a href="https://github.com/BearCleverProud/TAKT">Code</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/hagmil.jpg" alt=""></div><div>
+  <a class="th" href="./indexpics/hagmil.jpg"><img src="./indexpics/hagmil.jpg" alt="Enlarge figure"></a><div>
   <div class="t">Diagnose Like a Pathologist: Transformer-Enabled Hierarchical Attention-Guided Multiple Instance Learning for Whole Slide Image Classification</div>
   <div class="a"><b>Conghao Xiong</b>, Hao Chen, Joseph J. Y. Sung, Irwin King</div>
-  <div class="v"><b>IJCAI 2023</b><span class="tag">14.8%</span> <a href="https://www.ijcai.org/proceedings/2023/176">Paper</a><a href="https://github.com/BearCleverProud/HAG-MIL">Code</a></div>
+  <div class="v"><b class="ijcai">IJCAI 2023</b><span class="tag">14.8%</span> <a href="https://www.ijcai.org/proceedings/2023/176">Paper</a><a href="https://github.com/BearCleverProud/HAG-MIL">Code</a></div>
 </div></div>
 <div class="pub">
-  <div class="th"><img src="./indexpics/gastric.jpg" alt=""></div><div>
+  <a class="th" href="./indexpics/gastric.jpg"><img src="./indexpics/gastric.jpg" alt="Enlarge figure"></a><div>
   <div class="t">Prediction of Gastric Cancer Development from Intestinal Metaplasia Using Deep Learning Model in Gastric Biopsies</div>
   <div class="a"><b>Conghao Xiong</b>, Ronald C. K. Chan, Hao Chen, Louis H. S. Lau, Irwin King, Joseph J. Y. Sung</div>
-  <div class="v"><b>Gastroenterology 2023</b> <a href="https://www.sciencedirect.com/science/article/pii/S0016508523028494">Paper</a></div>
+  <div class="v"><b class="gastroenterology">Gastroenterology 2023</b> <a href="https://www.sciencedirect.com/science/article/pii/S0016508523028494">Paper</a></div>
 </div></div>
 
 <h3>Natural language processing</h3>
 <div class="pub">
-  <div class="th"><img src="./indexpics/eegiza.png" alt=""></div><div>
+  <a class="th" href="./indexpics/eegiza.png"><img src="./indexpics/eegiza.png" alt="Enlarge figure"></a><div>
   <div class="t">Embedding-Enhanced GIZA++: Improving Low-Resource Word Alignment Using Embeddings</div>
   <div class="a">Kelly Marchisio, <b>Conghao Xiong</b>, Philipp Koehn</div>
-  <div class="v"><b>AMTA 2022</b> <a href="https://aclanthology.org/2022.amta-research.20">Paper</a><a href="https://github.com/kellymarchisio/ee-giza">Code</a></div>
+  <div class="v"><b class="amta">AMTA 2022</b> <a href="https://aclanthology.org/2022.amta-research.20">Paper</a><a href="https://github.com/kellymarchisio/ee-giza">Code</a></div>
 </div></div>
 
 <h2>Talks</h2>
 <ul class="news">
-  <li><time>[12/2026]</time><span>ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents. QingKe Talk (青稞Talk) [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>].</span></li>
-  <li><time>[03/2026]</time><span>Exploiting Structure Beyond Labels for Data-Efficient Computational Pathology. PuzzleLogic (<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/">video</a>).</span></li>
+  <li><time datetime="2026-12">Dec 2026</time><span>ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents. QingKe Talk (青稞Talk) [<a href="https://mp.weixin.qq.com/s/bY_k2idv3CN3Mq-bKPxQkg">Announcement</a>].</span></li>
+  <li><time datetime="2026-03">Mar 2026</time><span>Exploiting Structure Beyond Labels for Data-Efficient Computational Pathology. PuzzleLogic (<a href="https://www.bilibili.com/video/BV1bXQfBkEuM/">video</a>).</span></li>
 </ul>
 
 <h2>Academic services</h2>
@@ -278,5 +278,45 @@ ul.news time { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; 
 <footer>Last updated December 2026.</footer>
 
 </main>
+<dialog aria-labelledby="figure-title">
+  <form method="dialog"><strong id="figure-title"></strong><button aria-label="Close figure" autofocus>×</button></form>
+  <img alt="">
+</dialog>
+<script>
+const news = document.querySelector('.news-scroll');
+function updateNews() {
+  const box = news.parentElement;
+  const range = news.scrollHeight - news.clientHeight;
+  // Keep a position cue on systems that hide scrollbars when idle.
+  box.classList.toggle('enhanced', range > 0 && news.offsetWidth === news.clientWidth);
+  box.style.setProperty('--size', 100 * news.clientHeight / news.scrollHeight + '%');
+  box.style.setProperty('--position', 100 * news.scrollTop / (range || 1) + '%');
+}
+news.addEventListener('scroll', updateNews, { passive: true });
+updateNews();
+if (window.ResizeObserver) {
+  const observer = new ResizeObserver(updateNews);
+  observer.observe(news);
+  observer.observe(news.firstElementChild);
+}
+
+const viewer = document.querySelector('dialog');
+const figure = viewer.querySelector('img');
+for (const link of document.querySelectorAll('.th')) {
+  const title = link.closest('.pub').querySelector('.t').textContent;
+  link.setAttribute('aria-label', 'Enlarge figure for ' + title);
+  link.addEventListener('click', event => {
+    if (!viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    figure.src = link.href;
+    figure.alt = title;
+    viewer.querySelector('strong').textContent = title;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click', event => {
+  if (event.target === viewer) viewer.close();
+});
+</script>
 </body>
 </html>
